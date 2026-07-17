@@ -81,7 +81,7 @@ Your answer: c
 
 ## 👥 Contributors
 
-- Fakhir Ahmed
+- Fakhir Ahmed (ldr)
 - Ahmed Muhammad Khan
 - Maham Naseer
 
